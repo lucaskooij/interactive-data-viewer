@@ -3,7 +3,7 @@
 ![SQLiteDemo](https://github.com/user-attachments/assets/20a20a72-463b-424e-8980-1159a2798d6b)
 
 
-Working with massive DataFrames in a standard IDE can be cumbersome and restrictive. [InteractiveDataViewer] bridges the gap between Python's analytical power and Excel's intuitive interface. By leveraging the [xlwings](https://www.xlwings.org/) library, this tool allows you to seamlessly push, manipulate, and explore your data in a familiar spreadsheet environment without losing your Python workflow.
+Working with massive DataFrames in a standard IDE can be cumbersome and restrictive. InteractiveDataViewer bridges the gap between Python's analytical power and Excel's intuitive interface. By leveraging the [xlwings](https://www.xlwings.org/) library, this tool allows you to seamlessly push, manipulate, and explore your data in a familiar spreadsheet environment without losing your Python workflow.
 
 ### Getting Started
 #### Prerequisites
